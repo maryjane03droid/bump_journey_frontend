@@ -104,33 +104,35 @@ I am continuously evolving BumpJourney. Below is our immediate developmental roa
 *   npm 
 
 ### Backend Setup
-1. Clone the repository and navigate to the project root:
-   ```bash
-   cd bump_journey_project
-Create and activate a virtual environment:
+This workspace currently contains the frontend app only, so there is no Django backend folder or `requirements.txt` present here yet. If your backend lives in a separate repository or folder, run:
 
-Bash
-python -m venv venv
+```bash
+cd bump_journey_project
+python -m venv .venv
+
 # On Windows:
-.\venv\Scripts\activate
-# On macOS/Linux:
-source venv/bin/activate
-Install backend dependencies:
+.\.venv\Scripts\activate
 
-### Bash
-pip install -r requirements.txtBash
+# On macOS/Linux:
+source .venv/bin/activate
+
+pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
-## Frontend Setup
+```
+
+### Frontend Setup
 Navigate to the frontend directory:
 
-Bash
-cd frontend
-Install Javascript dependencies:
-
-Bash
+```bash
+cd bump_journey_frontend
 npm install
+```
+
+> If PowerShell blocks the default `npm` command, use `npm.cmd install` instead.
+
 Start the React development environment:
 
-Bash
+```bash
 npm run dev
+```

@@ -6,14 +6,14 @@ import 'react-toastify/dist/ReactToastify.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
-import Welcome from './components/Welcome';
-import About from './components/About';
-import Contact from './components/Contact';
-import Careers from './components/Careers';
-import Login from './components/Login';
-import Signup from './components/Signup';
-import PregnancyTips from './components/PregnancyTips';
-import Shop from './components/Shop';
+import Welcome from './pages/Welcome';
+import About from './pages/About';
+import Contact from './pages/Contact';
+import Careers from './pages/Careers';
+import Login from './pages/Login';
+import Signup from './pages/Signup';
+import PregnancyTips from './pages/PregnancyTips';
+import Shop from './pages/Shop';
 
 import PatientDashboard from './components/patient/Dashboard';
 import Profile from './components/patient/Profile';
@@ -30,7 +30,7 @@ import AdminDashboard from './components/admin/AdminDashboard';
 import AdminUsers from './components/admin/User';
 import AdminCareers from './components/admin/CareerApplications';
 import AdminMessages from './components/admin/Messages';
-import ApplicationStatus from './components/ApplicationStatus';
+import ApplicationStatus from './pages/ApplicationStatus';
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuth();
   return isAuthenticated ? children : <Navigate to="/login" />;
